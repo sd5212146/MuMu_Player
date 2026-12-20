@@ -331,6 +331,8 @@ This project is for personal learning and communication purposes only.
 
 # 🇬🇧 English
 
+<p align="center"><a href="#chinese">中文</a> | <b>English</b></p>
+
 ## 📖 About
 
 **MuMu Player** is an Android music player designed specifically for **Anbernic RG Rotate**, a unique swivel-screen retro gaming handheld with a 3.5-inch 720×720 square display. The player fully utilizes the rotating hinge design, supporting automatic landscape/portrait layout switching.
@@ -439,6 +441,71 @@ Released in May 2026, the **Anbernic RG Rotate** is a swivel-screen Android hand
 **Fullscreen Mode**: Tap album art or swipe up
 - Swipe down to exit
 - Swipe up/down to toggle between cover and lyrics
+
+### Settings
+
+#### Music
+| Feature | Description |
+|------|------|
+| Scan music | Manually trigger a rescan |
+| Scan paths | Choose folders to scan (multi-select) |
+| Auto scan | Check for new songs when entering the library |
+| Skip sparse folders | Skip folders with fewer songs than a threshold |
+| Hidden folders | Mark folders to exclude from scanning |
+| NAS settings | Configure SMB network share paths |
+| Auto play on launch | Resume last playback when the app starts |
+
+#### System
+| Feature | Description |
+|------|------|
+| Player theme | Choose or customize Walkman-style themes (Classic White / Retro Orange / Cyber Blue / Forest Green / China Red / Walkman Classic / Walkman Black Gold) |
+| Custom theme | Freely configure primary, secondary, background, text, accent and button colors |
+| Screen ratio | Adaptive mode / manual cover size |
+| Cover size ratio | When adaptive is off, adjust the cover's screen share with a slider |
+| Lock screen control | Show playback controls on the lock screen when enabled |
+| Show lock button | Show the screen-lock button on the right in fullscreen playback |
+| Notification controls | Show playback controls in the notification shade (Android 13 compatible) |
+| Pause on volume zero | Auto-pause when system volume reaches 0 |
+| Portrait mode | Force portrait layout |
+| Auto orientation | Auto-detect screen orientation and switch layouts |
+| Gamepad | Enable L1/R1 track switching, D-pad navigation, etc. |
+| Equalizer | Open the built-in equalizer (presets + custom bands) |
+| Clear cache | Wipe app cache data in one tap |
+
+#### Lyrics & Covers
+| Feature | Description |
+|------|------|
+| Lyrics sources | Set online lyrics priority (LRCLIB→Migu→QQ→NetEase→Kuwo→Kugou; each toggleable) |
+| Write lyrics to file | Save lyrics as a sidecar .lrc file next to the song |
+| Load embedded lyrics | Read ID3 USLT / FLAC embedded lyrics tags |
+| Lyrics font size | 5 levels (Small / Default / Large / X-Large / XX-Large) |
+| Cover sources | Pick enabled cover providers (iTunes / Deezer / MusicBrainz / NetEase / QQ / Kugou) |
+| Batch fetch covers | Scan coverless songs and fetch/write covers one by one |
+| Lyrics / cover management | Manage cached data |
+
+---
+
+## 🔧 Tips
+
+### Gamepad Controls
+
+| Button | Action |
+|------|------|
+| L1 (double-tap) | Previous track |
+| R1 (double-tap) | Next track |
+| Select | Pause / play |
+| L + R (both) | Pause / play |
+| D-pad ← / B | Go back |
+| X | Volume + |
+| Y | Volume − |
+| D-pad ↑↓ | Move list selection |
+| D-pad → | Confirm / enter |
+
+### Notification
+
+With "Notification controls" enabled in Settings, the notification shade shows album art, song title and playback buttons:
+- **Collapsed**: 3 buttons (previous, play/pause, next)
+- **Expanded**: full 5 buttons (play mode, previous, play/pause, next, favorite)
 
 ---
 
